@@ -3,5 +3,16 @@
     "source.fixAll": "explicit",
     "source.organizeImports": "explicit",
     "source.sortMembers": "explicit"
-  }
+  },
+  "tailwindCSS.classAttributes": [
+    "class",
+    "className",
+    "ngClass",
+    "class:list",
+    "tw",
+    "tw.color",
+    "style",
+    "tw.style"
+  ],
+  "tailwindCSS.classFunctions": ["tw", "tw.color", "tw.style"]
 }

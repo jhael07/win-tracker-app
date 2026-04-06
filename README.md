@@ -1,50 +1,47 @@
-# Welcome to your Expo app 👋
+# W Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**Engineers and creatives deserve undeniable proof of their own competence.**
 
-## Get started
+Most people lose a battle they don't even know they're fighting: **negativity bias**. Your brain is hardwired to amplify failures and discard evidence of success. Win Tracker is a professional-grade "performance instrument" designed to fight this biology by building a permanent, undeniable body of evidence of your capability.
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🎯 The Philosophy: The Golden Circle
 
-2. Start the app
+### WHY
 
-   ```bash
-   npx expo start
-   ```
+We believe you aren't losing; you just have no record that you’re winning. Win Tracker exists to provide a permanent signal to combat imposter syndrome and the brain's natural negativity bias.
 
-In the output, you'll find options to open the app in a
+### HOW
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Evidence over Intentions:** We capture what you _did_, not what you _plan_ to do. A win, logged, becomes a fact.
+- **Zero-Friction Entry:** Designed for the 5-second window between tasks. Friction is the enemy of truth.
+- **Systemic Recovery:** We treat psychology like a degraded system—restore the missing signal (wins), and performance recovers.
+- **Professional Aesthetic:** Dark, precise, and zero noise. Your wins deserve the same aesthetic respect as your code editor.
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+### WHAT
 
-## Get a fresh project
+A high-performance mobile vault where every small win becomes a permanent record of momentum through a reactive "Daily Circle" UI and a media-rich "Evidence Vault."
 
-When you're ready, run:
+---
 
-```bash
-npm run reset-project
+## 🛠 Tech Stack
+
+Built with a modern, type-safe stack for maximum reliability and speed:
+
+- **Framework:** [Expo](https://expo.dev/) (React Native)
+- **Navigation:** [Expo Router](https://docs.expo.dev/router/introduction/) (File-based)
+- **State Management:** [Zustand](https://github.com/pmndrs/zustand)
+- **Styling:** [twrnc](https://github.com/jaredh159/tailwind-react-native-classnames) (Tailwind CSS)
+
+---
+
+## 📂 Project Structure
+
+```text
+app/                 # Expo Router file-based navigation
+components/          # Atomic UI components
+features/            # Domain-specific logic (Wins, Vault, Analytics)
+lib/                 # Third-party configs (Drizzle, Neon)
+assets/              # Design tokens, fonts, and brand images
 ```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
